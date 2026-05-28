@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+
+  <title>The Devotion Trigger — Watch Before It's Gone</title>
+  <meta name="description" content="How to make any man who ignores you right now obsess over you and want to lock you down for good using the Devotion Trigger.">
+
+  <!-- TODO: Substituir PLACEHOLDER_PIXEL_META pelo ID do Pixel Meta
+       (task ClickUp "Criar pixel - the-devotion-code", fornecido pelo Fischer) -->
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','PLACEHOLDER_PIXEL_META');fbq('track','PageView');</script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=PLACEHOLDER_PIXEL_META&ev=PageView&noscript=1"/></noscript>
+
+  <link rel="dns-prefetch" href="https://cdn.utmify.com.br">
+  <link rel="dns-prefetch" href="https://connect.facebook.net">
+
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --bg:#000000;
+      --bg-card:#111111;
+      --bg-card-border:#1e1e1e;
+      --text:#ffffff;
+      --text-muted:#aaaaaa;
+      --red:#e02020;
+      --red-dark:#b81a1a;
+      --red-glow:rgba(224,32,32,.35);
+      --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif
+    }
+    html,body{background:var(--bg);color:var(--text);font-family:var(--sans);min-height:100vh;overflow-x:hidden;line-height:1.6}
+    .page{min-height:100vh;display:flex;flex-direction:column}
+
+    /* ── Timer strip ── */
+    .timer-strip{background:var(--red);padding:13px 20px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:700;color:#fff;text-align:center;letter-spacing:.01em;font-family:var(--sans)}
+    .timer-strip .warn-icon{font-style:normal;flex-shrink:0}
+    .timer-strip #countdown{font-variant-numeric:tabular-nums;letter-spacing:.05em}
+
+    /* ── Layout principal ── */
+    .content{width:100%;max-width:620px;margin:0 auto;padding:32px 20px 56px}
+
+    /* ── Headline ── */
+    .headline{font-size:27px;line-height:1.27;font-weight:800;color:#fff;text-align:center;margin-bottom:28px;letter-spacing:-.01em}
+    .headline .hl-red{color:var(--red)}
+    @media(min-width:480px){.headline{font-size:33px}}
+
+    /* ── GIF / Placeholder player ── */
+    .player-link{display:block;text-decoration:none;margin:0 auto 28px;max-width:560px}
+    .player-wrap{position:relative;width:100%;aspect-ratio:16/9;background:#0d0d0d;border-radius:8px;border:2px solid #2a2a2a;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;cursor:pointer}
+    .player-wrap:hover .play-icon{transform:scale(1.1)}
+    .play-icon{width:64px;height:64px;background:rgba(224,32,32,.85);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:transform .18s ease;flex-shrink:0}
+    .play-icon svg{width:26px;height:26px;fill:#fff;margin-left:4px}
+    .player-label{color:#cccccc;font-size:14px;letter-spacing:.02em;text-align:center;padding:0 16px}
+    /* TODO: Substituir o bloco .player-wrap inteiro pelo GIF real do expert
+             mantendo a tag <a href="/vsl/"> ao redor. Exemplo:
+             <img src="/presell/expert.gif" alt="Watch the presentation" style="width:100%;border-radius:8px;display:block"> */
+
+    /* ── Copy / texto ── */
+    .copy{font-size:16.5px;line-height:1.8;color:#e8e8e8;text-align:left;margin-bottom:28px}
+    .copy p+p{margin-top:18px}
+    .copy strong{color:var(--red);font-weight:700}
+
+    /* ── Separador ── */
+    .divider{width:48px;height:3px;background:var(--red);border-radius:2px;margin:0 auto 28px}
+
+    /* ── Botão CTA ── */
+    .cta-btn{display:flex;align-items:center;justify-content:center;width:100%;margin:0 auto 8px;padding:22px 24px;background:linear-gradient(135deg,var(--red),var(--red-dark));color:#fff;font-family:var(--sans);font-size:16px;font-weight:800;letter-spacing:.01em;text-align:center;border:none;border-radius:8px;cursor:pointer;text-decoration:none;transition:transform .15s ease,box-shadow .2s ease;box-shadow:0 4px 20px var(--red-glow);line-height:1.35}
+    .cta-btn:hover{transform:translateY(-2px);box-shadow:0 8px 32px var(--red-glow)}
+    .cta-btn:active{transform:translateY(0);box-shadow:0 3px 12px var(--red-glow)}
+
+    /* ── Depoimentos ── */
+    .testimonials-section{margin:40px 0 32px}
+    .testimonials-title{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red);text-align:center;margin-bottom:20px}
+    .testimonial-card{background:var(--bg-card);border:1px solid var(--bg-card-border);border-radius:10px;padding:20px;margin-bottom:16px;display:flex;flex-direction:column;gap:14px}
+    .t-header{display:flex;align-items:center;gap:14px}
+    .t-avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;flex-shrink:0;border:2px solid var(--bg-card-border)}
+    .t-name{font-weight:800;font-size:15px;color:#fff}
+    .t-age{font-size:13px;color:var(--text-muted);font-weight:400}
+    .t-stars{color:var(--red);font-size:14px;letter-spacing:.05em;margin-top:2px}
+    .t-quote{font-size:15px;line-height:1.72;color:#dddddd;font-style:italic}
+    .t-quote::before{content:'\201C'}
+    .t-quote::after{content:'\201D'}
+
+    /* ── Footer ── */
+    .page-footer{margin-top:36px;padding-top:20px;border-top:1px solid #1a1a1a;text-align:center;font-size:12px;color:#555555}
+
+    /* ── Responsivo ── */
+    @media(max-width:480px){
+      .headline{font-size:23px}
+      .copy{font-size:15.5px}
+      .cta-btn{font-size:15px;padding:20px 18px}
+      .t-avatar{width:54px;height:54px}
+      .timer-strip{font-size:13px}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- 1. TIMER STRIP -->
+    <div class="timer-strip">
+      <span class="warn-icon">⚠</span>
+      <span>WARNING: This video goes offline in <span id="countdown">59:01</span></span>
+    </div>
+
+    <main class="content">
+
+      <!-- 2. HEADLINE -->
+      <h1 class="headline">
+        How to make any man who ignores you right now
+        <span class="hl-red">obsess over you</span>
+        and want to lock you down for good using the
+        <span class="hl-red">Devotion Trigger</span>
+      </h1>
+
+      <!-- 3. GIF DO EXPERT (placeholder clicável) -->
+      <!-- TODO: Substituir o conteúdo interno de .player-wrap pelo GIF real do expert.
+           Manter a tag <a href="/vsl/"> ao redor — o bloco inteiro deve continuar clicável.
+           Exemplo de substituição:
+           <img src="/presell/expert.gif" alt="Watch the presentation" style="width:100%;border-radius:8px;display:block">
+      -->
+      <a href="/vsl/" class="player-link" aria-label="Watch the presentation">
+        <div class="player-wrap">
+          <div class="play-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <span class="player-label">&#9654; Watch the presentation</span>
+        </div>
+      </a>
+
+      <div class="divider"></div>
+
+      <!-- 4. TEXTO (copy exata do briefing) -->
+      <div class="copy">
+        <p>In just a few minutes this guy spills what every other man hides from you, no fluff. He's gonna show you the <strong>Devotion Trigger</strong>.</p>
+        <p>It's the signal that makes the man who ignores you start chasing after you. Then he starts getting jealous and scared of losing you.</p>
+        <p>This isn't that tired "know your worth" advice that never changed a thing for you. So drop everything, don't pick up your phone, and don't skip a single second.</p>
+        <p>Because tonight he could already be texting you, wanting to make it official.</p>
+      </div>
+
+      <!-- 5. BOTÃO 1 -->
+      <a href="/vsl/" class="cta-btn">
+        I want to flip on the Devotion Trigger and have him chasing me tonight
+      </a>
+
+      <!-- 6. DEPOIMENTOS -->
+      <section class="testimonials-section" aria-label="Success stories">
+        <p class="testimonials-title">Real results from real women</p>
+
+        <!-- Ashley -->
+        <div class="testimonial-card">
+          <div class="t-header">
+            <img class="t-avatar" src="/presell/testimonials/ashley.jpg" alt="Ashley" width="64" height="64">
+            <div>
+              <div class="t-name">Ashley <span class="t-age">· 34</span></div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="t-quote">Three days after I tried this I got asked to be his girlfriend. Now he's already talking about moving in together and setting a wedding date. I still can't believe it changed this fast.</p>
+        </div>
+
+        <!-- Jessica -->
+        <div class="testimonial-card">
+          <div class="t-header">
+            <img class="t-avatar" src="/presell/testimonials/jessica.jpg" alt="Jessica" width="64" height="64">
+            <div>
+              <div class="t-name">Jessica <span class="t-age">· 29</span></div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="t-quote">I used to fight his mom for his attention and felt like I was nothing to him. Now he tells her right to her face that I'm his number one priority. It changed everything.</p>
+        </div>
+
+        <!-- Megan -->
+        <div class="testimonial-card">
+          <div class="t-header">
+            <img class="t-avatar" src="/presell/testimonials/megan.jpg" alt="Megan" width="64" height="64">
+            <div>
+              <div class="t-name">Megan <span class="t-age">· 33</span></div>
+              <div class="t-stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="t-quote">I spent a year and three months being treated like his second choice. I tried this and three weeks later he showed up at my door with flowers asking me to be his girlfriend. I cried before I even opened the door.</p>
+        </div>
+      </section>
+
+      <!-- 7. BOTÃO 2 (repetido) -->
+      <a href="/vsl/" class="cta-btn">
+        I want to flip on the Devotion Trigger and have him chasing me tonight
+      </a>
+
+      <div class="page-footer">
+        &copy; 2026 &mdash; For adults only. All rights reserved.
+      </div>
+
+    </main>
+
+  </div>
+
+  <!-- Countdown JS — começa em 59:01 (3541 s), persiste via sessionStorage -->
+  <script>
+    (function(){
+      var KEY='devotion_presell_ts';
+      var DURATION=3541;
+      var stored=sessionStorage.getItem(KEY);
+      var secs=stored!==null?Math.max(0,parseInt(stored,10)):DURATION;
+      if(stored===null)sessionStorage.setItem(KEY,secs);
+      var el=document.getElementById('countdown');
+      function fmt(s){var m=Math.floor(s/60),sec=s%60;return String(m).padStart(2,'0')+':'+String(sec).padStart(2,'0')}
+      function tick(){if(el)el.textContent=fmt(secs);if(secs>0){secs--;sessionStorage.setItem(KEY,secs)}}
+      tick();
+      setInterval(tick,1000);
+    })();
+  </script>
+
+  <!-- TODO: Substituir PLACEHOLDER_UTMIFY_ID pelo ID do Pixel UTMify
+       (task ClickUp "Criar pixel - the-devotion-code", fornecido pelo Fischer) -->
+  <script>
+    window.pixelId="PLACEHOLDER_UTMIFY_ID";
+    var _up=document.createElement("script");
+    _up.setAttribute("async","");
+    _up.setAttribute("defer","");
+    _up.setAttribute("src","https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+    document.head.appendChild(_up);
+  </script>
+  <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
+
+</body>
+</html>
